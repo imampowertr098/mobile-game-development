@@ -12,7 +12,6 @@
 2. **3 Saniyede Anlaşılır:** Uzun öğreticiler (tutorial) yerine açıldığı anda tek bakışta kavranan, tek başparmakla rahatça oynanan deneyimler.
 3. **"Bir Tur Daha" Hissi:** 1–3 dakikalık kısa turlar, adil zorluk eğrisi ve kaybetme anından tek dokunuşla (`< 0.5 sn`) anında yeniden başlatma.
 4. **Hafiflik ve Düşük Bağımlılık:** Şişkin SDK'lar ve gereksiz kütüphaneler yasaktır. Giriş/orta seviye Android cihazlarda bile sabit **60 FPS** ve **< 50 MB** paket boyutu hedeflenir.
-5. **Oyuncuya Saygı:** Çekirdek oyun deneyimi uçak modunda (offline) eksiksiz çalışır; dark pattern, agresif reklam veya yapay enerji engelleri kullanılmaz.
 
 ---
 
