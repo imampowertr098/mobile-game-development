@@ -1,0 +1,35 @@
+# Build çıktıları ve ikili paketler
+builds/
+**/builds/
+*.apk
+*.aab
+*.ipa
+*.app
+*.exe
+
+# İmzalama anahtarları ve gizli bilgiler
+*.keystore
+*.jks
+*.p12
+*.mobileprovision
+*.env
+.env.*
+secrets/
+
+# Godot motor önbelleği ve yerel export ayarları
+.godot/
+.import/
+export_presets.cfg
+
+# Web / Node / Capacitor geçici dosyaları
+node_modules/
+dist/
+.cache/
+
+# İşletim sistemi ve editör kalıntıları
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*.tmp
+*.log
