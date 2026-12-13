@@ -1,33 +1,36 @@
 ---
 name: monetization-design
-description: Stüdyonun hafif ve etik ilkelerine uygun şekilde ödüllü reklam, reklam kaldırma IAP ve isteğe bağlı kozmetik gelir modelini tasarlar. Dark pattern içermeyen, oyuncu güvenini koruyan bir gelir planı eklenirken kullanılır.
+description: Mobil oyunlar için banner, geçiş (interstitial) ve ödüllü (rewarded) reklam yerleşimleri ile isteğe bağlı reklam kaldırma (No-Ads) IAP ve kozmetik gelir modelini tasarlar. Oyuna reklam veya uygulama içi satın alma planlanırken kullanılır.
 ---
 
-# Etik ve Hafif Monetizasyon Tasarımı
+# Reklam ve Monetizasyon Tasarımı
 
-Gelir modeli oyuncuyu bezdirerek değil, oyuncunun gönüllü ve adil değer takası yapmasıyla kurulmalıdır.
+Basit ve bağlayıcı mobil oyunlarda ana gelir kanalı reklamlar (banner, geçiş, ödüllü) ile isteğe bağlı reklam kaldırma (No-Ads) satın alımıdır. Amaç hem geliri maksimize etmek hem de Google Play / App Store reklam politikalarına tam uyum sağlayarak red veya hesap askısı riskini sıfırlamaktır.
 
 ## Ne zaman kullanılır
 - Çekirdek döngü ve oyun hissi kanıtlandıktan sonra (asla gri kutu aşamasından önce değil).
-- Oyuna reklam veya uygulama içi satın alma (IAP) planlanırken.
+- Oyuna reklam yerleşimi veya uygulama içi satın alma (IAP) planlanırken.
 
 ## Adımlar
-1. `AGENTS.md` kuralını hatırla: **En fazla 1 reklam SDK'sı** ve mümkünse sıfır ekstra şişkinlik; eklemeden önce kullanıcı onayını al.
-2. Stüdyonun izin verilen modellerinden en uygun olanı seç:
-   - **Ödüllü Reklam (Rewarded Video - Öncelikli):** Oyuncunun kendi isteğiyle başlattığı "Devam Et (tur başına max 1 kez)", "2x Ödül" veya "Ücretsiz İpucu".
-   - **Reklam Kaldırma IAP (No Ads):** Makul, tek seferlik satın alma (zorunlu geçiş reklamları varsa tümünü kaldırır).
-   - **Kozmetik IAP / Açılabilir İçerik:** Oynanış gücü vermeyen (pay-to-win olmayan) tema, renk paleti, karakter görünümü.
-3. **Kesin Yasaklar (Dark Patterns):**
-   - Her tur sonu oyuncuyu bunaltan agresif geçiş (interstitial) reklamları.
-   - Yanlışlıkla tıklamaya zorlayan gizli kapatma butonları veya sahte ödül uyarıları.
-   - Enerji/can sayacı ile oyuncuyu oyundan atan yapay engeller.
-4. Çevrimdışı kuralını doğrula: İnternet yokken reklamlar sessizce devre dışı kalmalı, temel oyun akışı asla bozulmamalıdır.
-5. Seçilen modeli ve yerleşim noktalarını `games/<slug>/docs/GDD.md` içindeki "Monetizasyon" bölümüne yaz.
+1. `AGENTS.md` kuralını hatırla: **En fazla 1 reklam SDK'sı** (ör. AdMob) ve mümkünse sıfır ekstra şişkinlik; eklemeden önce kullanıcı onayını al.
+2. Oyunun akışına uygun reklam ve gelir katmanlarını belirle:
+   - **Banner Reklam:** Ekranın alt veya üst güvenli alanında sabit; oynanış butonlarıyla arasında yeterli boşluk bırak (yanlış tıklama ve AdMob politika ihlali önleme).
+   - **Geçiş Reklamı (Interstitial):** Yalnızca doğal duraklama anlarında (tur/bölüm sonu, yeniden başlatma geçişi) ve belirli sıklıkla (ör. her 2–3 turda bir veya minimum bekleme süresiyle) göster; asla oynanışın ortasında açma.
+   - **Ödüllü Reklam (Rewarded Video):** Oyuncunun isteğiyle başlattığı yüksek getirili yerleşimler ("Devam Et", "2x Ödül", "Ücretsiz İpucu / Hak").
+   - **Reklam Kaldırma IAP (No Ads):** Tek seferlik satın alma ile zorunlu reklamları (banner + interstitial) kaldırır; ödüllü reklamlar isteğe bağlı olarak kalabilir.
+   - **Kozmetik IAP (İsteğe Bağlı):** Tema, renk paleti, karakter görünümü.
+3. **Mağaza ve AdMob Politika Kontrolleri (Red Önleme):**
+   - Geliştirme ve test sırasında mutlaka **resmi test reklam kimliklerini** kullan; gerçek ID'lerle kendi cihazında tıklama yapma.
+   - Reklam yüklenmeden önce ekranı kilitleme; internet yoksa oyun akışı sessizce devam etsin.
+   - Avrupa/İngiltere (EEA/UK) kullanıcıları için UMP / GDPR rıza (consent) penceresini ve iOS için ATT iznini (gerekiyorsa) planla.
+   - Sahte kapatma butonu veya oyuncuyu yanlış tıklamaya iten yerleşimler kullanma.
+4. Seçilen reklam formatlarını, sıklık (cooldown) ayarlarını ve yerleşim noktalarını `games/<slug>/docs/GDD.md` içindeki "Monetizasyon" bölümüne yaz.
 
 ## Kontrol listesi
-- [ ] İlk 2–3 turda zorunlu reklam gösterilmiyor.
-- [ ] Pay-to-win mekanik veya dark pattern yok.
-- [ ] Çevrimdışı modda oyun eksiksiz oynanabiliyor.
+- [ ] Banner reklam, etkileşimli oyun butonlarından güvenli mesafede.
+- [ ] Geçiş reklamı (interstitial) yalnızca doğal geçiş anlarında ve makul sıklıkla tetikleniyor.
+- [ ] Geliştirme sürecinde yalnızca test reklam ID'leri kullanılıyor.
+- [ ] İnternet yokken reklam başarısız olsa bile oyun kilitlenmiyor.
 - [ ] Reklam SDK kurulumu için kullanıcı onayı alındı.
 
 ## Yararlı GitHub Repoları

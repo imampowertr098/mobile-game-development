@@ -41,7 +41,7 @@ Her oyun projesi aşağıdaki aşamalardan geçer. İlgili aşamaya geldiğinde 
 4. **Çekirdek Prototip (`core-loop-prototype`):** 1–3 gün içinde gri kutu (greybox) prototip çıkar. Eğlenceli değilse `archive/` altına taşı.
 5. **Playtest ve Geri Bildirim (`playtest-feedback`):** Gerçek cihazda test et, gözlemleri `docs/playtest-notes.md`'ye kaydet ve devam/revizyon/iptal kararı ver.
 6. **Arayüz, Oyun Hissi ve Performans Cilası (`mobile-ui-design`, `game-feel-juice`, `mobile-performance`):** HUD ve menüleri başparmak bölgesi, güvenli alan ve okunabilirlik kurallarına göre tasarla; tween, ekran sarsıntısı, partikül, ses ve haptik ekle; 60 FPS ve <50 MB bütçesini doğrula.
-7. **Monetizasyon Tasarımı (`monetization-design`):** Etik ve hafif model kur (ödüllü reklam, reklam kaldırma IAP, isteğe bağlı kozmetik). Dark pattern kullanma.
+7. **Monetizasyon Tasarımı (`monetization-design`):** Banner, geçiş (interstitial) ve ödüllü (rewarded) reklam yerleşimleri ile isteğe bağlı reklam kaldırma (No-Ads) IAP planını mağaza politikalarına uygun şekilde kur.
 8. **Mağaza Listeleme ve Yayın (`aso-store-listing`, `store-release`):** Mağaza metinlerini, görselleri, imzalama ve gizlilik kontrollerini tamamlayıp iç testten yayına çık.
 9. **Yayın Sonrası Analiz (`post-launch-analytics`):** D1/D7/D30 tutma (retention), oturum süresi ve ARPDAU metriklerine göre küçük güncellemeler planla.
 
@@ -112,7 +112,7 @@ Bir oyun veya kilometre taşı "tamamlandı" sayılmadan önce şu 5 şartı sa�
 | `mobile-ui-design` | HUD, menü ve ayar ekranlarını tasarlarken; ikon, font ve renk paleti seçerken. |
 | `game-feel-juice` | Kontrolleri, vuruş hissini, animasyonları ve ses/haptik tepkileri cilalarken. |
 | `mobile-performance` | FPS, draw call, bellek, pil ve paket boyutunu optimize ederken. |
-| `monetization-design` | Oyuna etik reklam veya uygulama içi satın alma (IAP) tasarlarken. |
+| `monetization-design` | Oyuna banner, geçiş veya ödüllü reklam yerleşimi ile uygulama içi satın alma (IAP) tasarlarken. |
 | `aso-store-listing` | Google Play / App Store başlık, açıklama, ikon ve ekran görüntüsü hazırlarken. |
 | `store-release` | Mağaza yayını öncesi son teknik, yasal ve sürüm kontrollerini yaparken. |
 | `post-launch-analytics` | Yayın sonrası retention ve oyuncu metriklerini değerlendirip güncelleme planlarken. |

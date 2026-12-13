@@ -32,8 +32,9 @@
 - Kalıcı ilerleme (en yüksek skor, seviye, açılabilir tema vb.) nedir?
 
 ## 7. Monetizasyon Planı
-- **Model:** [Örn. Yalnızca ödüllü reklam (devam et) + Reklam Kaldırma IAP]
-- **Not:** Çevrimdışı modda oyun kesintisiz oynanır, dark pattern kullanılmaz.
+- **Reklam Formatları:** [Örn. Alt banner + her 2-3 turda bir geçiş (interstitial) + isteğe bağlı ödüllü reklam (Devam Et / 2x Ödül)]
+- **IAP (Varsa):** [Örn. Reklam Kaldırma (No-Ads) tek seferlik satın alma / kozmetik]
+- **Politika Notu:** Test reklam ID'leri ile geliştirilir; banner butonlardan güvenli mesafede tutulur; internet yokken oyun kesintisiz devam eder.
 
 ## 8. Sanat ve Ses Yönü
 - **Görsel Stil:** [Minimal, yüksek kontrastlı, temiz şekiller, renk paleti]

@@ -90,7 +90,7 @@ Her oyun projesi aşağıdaki 9 aşamadan geçer. Ajanlar ilgili aşamada karş�
         │
 6. Arayüz, Cila ve Performans (mobile-ui-design + game-feel-juice + mobile-performance)
         │
-7. Etik Monetizasyon (monetization-design) ──► Ödüllü reklam / No-Ads IAP / Kozmetik
+7. Monetizasyon (monetization-design) ──► Banner / Geçiş / Ödüllü Reklam + No-Ads IAP
         │
 8. Mağaza Sayfası ve Yayın (aso-store-listing + store-release) ──► Red önleme + Internal Test -> Yayın
         │
@@ -112,7 +112,7 @@ Her oyun projesi aşağıdaki 9 aşamadan geçer. Ajanlar ilgili aşamada karş�
 | [`mobile-ui-design`](.agents/skills/mobile-ui-design/SKILL.md) | Başparmak bölgesi, `>= 48 dp / 44 pt` dokunma hedefleri, Godot güvenli alan, WCAG AA kontrast, font ve ikon seti tasarımını yönetir. |
 | [`game-feel-juice`](.agents/skills/game-feel-juice/SKILL.md) | Tween, hit-stop, kontrollü ekran sarsıntısı, partikül, ses perdesi (pitch) artışı ve haptik geri bildirim ekler. |
 | [`mobile-performance`](.agents/skills/mobile-performance/SKILL.md) | Sabit 60 FPS, bellek/GC hijyeni, görsel/ses sıkıştırma, sprite atlas ve `< 50 MB` paket boyutu denetimi yapar. |
-| [`monetization-design`](.agents/skills/monetization-design/SKILL.md) | Dark pattern olmadan ödüllü reklam, Reklam Kaldırma IAP ve isteğe bağlı kozmetik gelir modeli kurar. |
+| [`monetization-design`](.agents/skills/monetization-design/SKILL.md) | Banner, geçiş (interstitial) ve ödüllü reklam yerleşimleri ile isteğe bağlı No-Ads IAP / kozmetik gelir modeli kurar. |
 | [`aso-store-listing`](.agents/skills/aso-store-listing/SKILL.md) | Google Play ve App Store başlık, kısa/uzun açıklama, anahtar kelime, ikon ve ekran görüntüsü planını hazırlar. |
 | [`store-release`](.agents/skills/store-release/SKILL.md) | İmzalama, sürüm numarası, gizlilik politikası, Data Safety / Privacy Manifest, red önleme taraması ve iç test kontrol listesini yürütür. |
 | [`post-launch-analytics`](.agents/skills/post-launch-analytics/SKILL.md) | Crash oranı, D1/D7/D30 tutma, mağaza yorumları ve güncellemeler arası APK/AAB izin-boyut farklarını değerlendirir. |
