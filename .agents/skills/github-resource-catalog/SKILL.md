@@ -28,6 +28,8 @@ Seçim ölçütü: genelde ≥1k yıldız (resmi veya tek seçenek olan entegras
 | :--- | :--- | :--- | :--- | :--- |
 | [godotengine/godot](https://github.com/godotengine/godot) | 122k | MIT | Motor | Stüdyo varsayılanı |
 | [godotengine/godot-demo-projects](https://github.com/godotengine/godot-demo-projects) | 9.9k | MIT | Referans | Resmi örnekler: mobil girdi, 2D fizik, UI |
+| [Maaack/Godot-Game-Template](https://github.com/Maaack/Godot-Game-Template) | 1.8k | MIT | Referans | Hazır ana menü, ayarlar, duraklatma, credits ve sahne yükleyici şablonu |
+| [crystal-bit/godot-game-template](https://github.com/crystal-bit/godot-game-template) | 1k | MIT | Referans | Genel Godot proje yapısı ve düzen referansı |
 | [Calinou/awesome-godot](https://github.com/Calinou/awesome-godot) | 11k | CC-BY-4.0 | Referans | Godot eklenti/araç listesi |
 | [phaserjs/phaser](https://github.com/phaserjs/phaser) | 41k | MIT | Bağımlılık | HTML5 yolu için tam 2D oyun çerçevesi |
 | [pixijs/pixijs](https://github.com/pixijs/pixijs) | 49k | MIT | Bağımlılık | Yalnızca hızlı 2D render; oyun mantığı sende |

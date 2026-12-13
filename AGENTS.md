@@ -26,7 +26,8 @@ Bu depo, **basit ama bağlayıcı** mobil oyunlar geliştiren ve yayınlayan ba�
 | `shared/` | 2 veya daha fazla oyunda ortak kullanılan küçük kod modülleri ve lisanslı asset'ler. |
 | `marketing/` | Stüdyo marka kimliği, basın kiti ve sosyal medya varlıkları. |
 | `legal/` | Gizlilik politikası ve kullanım şartları şablonları. |
-| `tools/scripts/` | Tekrarlayan işleri kolaylaştıran küçük yardımcı betikler. |
+| `tools/scripts/` | Tekrarlayan işleri kolaylaştıran yardımcı betikler (ör. `new-game.ps1`). |
+| `.github/workflows/` | Gizli anahtar ve beceri şeması doğrulayan hafif CI iş akışları. |
 | `archive/` | İptal edilen veya beklemeye alınan prototiplerin taşındığı arşiv klasörü. |
 
 ---

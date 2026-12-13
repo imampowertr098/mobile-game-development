@@ -14,8 +14,10 @@ Bu beceri, her oyunun kendi kendine yeten ve standart bir klasör yapısında ba
 ## Adımlar
 1. Oyun için küçük harfli, tireli (`kebab-case`) bir `slug` belirle (ör. `tap-tower`).
 2. `games/<slug>/` klasörünün zaten var olmadığını kontrol et; varsa üzerine yazma, kullanıcıya sor.
-3. `games/_template/` klasörünü tüm alt klasör ve dosyalarıyla `games/<slug>/` olarak kopyala.
-4. `games/<slug>/README.md` dosyasını aç; oyun adını, başlangıç durumunu (`idea` veya `prototype`), seçilen motoru ve çalıştırma notlarını doldur.
+3. `games/_template/` klasörünü tüm alt klasör ve dosyalarıyla `games/<slug>/` olarak kopyala (veya `.\tools\scripts\new-game.ps1 -Slug "<slug>" -Title "<Oyun Adı>"` betiğini çalıştır).
+4. `games/<slug>/src/` içinde özellik odaklı (feature-driven) yapıyı koru: `autoload/` (yalnızca hafif tekil yöneticiler: `SaveManager`, `AudioManager`, `AdManager`), `features/` (oynanış mekanikleri) ve `ui/` (HUD, Duraklat, Game Over, Ayarlar).
+5. `games/<slug>/localization/strings.csv` dosyasını aç ve oyuna özel EN/TR metin anahtarlarını hazırla.
+6. `games/<slug>/README.md` dosyasını aç; oyun adını, başlangıç durumunu (`idea` veya `prototype`), seçilen motoru ve çalıştırma notlarını doğrula.
 5. `games/<slug>/docs/GDD.md` dosyasındaki ilk başlıkları (oyun adı, tek cümlelik pitch, motor) doldur.
 6. `games/<slug>/docs/CHANGELOG.md` dosyasına başlangıç tarihli ilk kaydı ekle.
 7. `studio/roadmap.md` tablosuna yeni oyun için bir satır ekle (`Durum: idea` veya `prototype`).

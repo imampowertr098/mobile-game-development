@@ -1,0 +1,18 @@
+keys,en,tr
+UI_PLAY,Play,Oyna
+UI_TAP_TO_START,Tap to Start,Başlamak İçin Dokun
+UI_RETRY,Try Again,Tekrar Dene
+UI_CONTINUE,Continue,Devam Et
+UI_WATCH_AD_CONTINUE,Watch Ad to Continue,Devam Etmek İçin Reklam İzle
+UI_PAUSE,Paused,Duraklatıldı
+UI_RESUME,Resume,Devam Et
+UI_SETTINGS,Settings,Ayarlar
+UI_SOUND,Sound,Ses
+UI_MUSIC,Music,Müzik
+UI_HAPTICS,Vibration,Titreşim
+UI_REMOVE_ADS,Remove Ads,Reklamları Kaldır
+UI_RESTORE_PURCHASES,Restore Purchases,Satın Alımları Geri Yükle
+UI_SCORE,Score,Skor
+UI_BEST,Best,En İyi
+UI_GAME_OVER,Game Over,Oyun Bitti
+UI_PRIVACY_POLICY,Privacy Policy,Gizlilik Politikası

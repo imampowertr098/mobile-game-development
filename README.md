@@ -22,6 +22,11 @@ Mobile Game Development/
 ├── AGENTS.md                        # Yapay zekâ ajanları için ana kurallar ve çalışma rehberi
 ├── README.md                        # Çalışma alanının ayrıntılı dokümantasyonu (bu dosya)
 ├── .gitignore                       # Build çıktıları, keystore/gizli anahtarlar ve motor önbellekleri
+├── .gitattributes                   # Tek tip satır sonu (LF) ve ikili (binary) dosya kuralları
+├── .editorconfig                    # Editör girinti ve UTF-8 kodlama standardı
+├── .github/
+│   └── workflows/
+│       └── repo-check.yml           # Push/PR'da gizli anahtar ve beceri şeması doğrulaması
 ├── .agents/
 │   └── skills/                      # Antigravity ajan becerileri (12 adet SKILL.md)
 │       ├── new-game-setup/          # Yeni oyun projesi kurulumu
@@ -43,8 +48,14 @@ Mobile Game Development/
 │       ├── docs/
 │       │   ├── GDD.md               # Oyun Tasarım Belgesi şablonu
 │       │   ├── CHANGELOG.md         # Sürüm ve kilometre taşı geçmişi
-│       │   └── playtest-notes.md    # Test oturumu gözlem kayıtları
-│       ├── src/                     # Oyun kaynak kodları ve sahneleri
+│       │   ├── playtest-notes.md    # Test oturumu gözlem kayıtları
+│       │   └── release-checklist.md # Yayın öncesi teknik, reklam ve mağaza onay listesi
+│       ├── localization/
+│       │   └── strings.csv          # Godot 4 uyumlu EN / TR yerelleştirme şablonu
+│       ├── src/                     # Özellik odaklı (feature-driven) kaynak kodları
+│       │   ├── autoload/            # Hafif tekil yöneticiler (Save, Audio, Ad)
+│       │   ├── features/            # Oynanış mekanikleri
+│       │   └── ui/                  # HUD, Duraklat, Game Over, Ayarlar
 │       ├── assets/                  # Oyuna özel görsel (art), ses (audio) ve fontlar
 │       ├── store/                   # Mağaza metinleri (listing.md), ikonlar ve ekran görüntüleri
 │       └── builds/                  # Yerel paket çıktıları (.gitignore ile hariç tutulur)
@@ -53,6 +64,7 @@ Mobile Game Development/
 │   ├── design-principles.md         # 6 çekirdek mobil tasarım ilkesi
 │   ├── tech-stack.md                # Motor seçimi ve hafif bağımlılık politikası
 │   ├── roadmap.md                   # Tüm oyunların durum takip tablosu
+│   ├── metrics.md                   # Yayınlanan oyunların D1/D7, crash ve eCPM tablosu
 │   └── ideas/
 │       └── ideas-backlog.md         # Puanlamalı oyun fikir havuzu
 ├── shared/
@@ -67,7 +79,8 @@ Mobile Game Development/
 │   ├── privacy-policy-template.md   # Türkçe / İngilizce Gizlilik Politikası şablonu
 │   └── terms-of-service-template.md # Türkçe / İngilizce Kullanım Şartları şablonu
 ├── tools/
-│   └── scripts/                     # Tekrarlayan işler için yardımcı otomasyon betikleri
+│   └── scripts/
+│       └── new-game.ps1             # Tek komutla yeni oyun oluşturan PowerShell betiği
 └── archive/                         # İptal edilen veya beklemeye alınan prototipler
 ```
 
